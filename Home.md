@@ -45,17 +45,17 @@ työkalut
 * smartmet-tools-qdcontour
 
 Siirtyminen
-# repojen luonti /Laila
-# muutetaan namespacet /Anssi
-# muutetaan konfiguraatio NFS:lle /Pertti
-# poistetaan suuret tiedostot /Anssi & Santtu & Mika
-# tarkistetaan pakettien changelog (asiakkuudet pois) /Mika
-# viedään koodi githubiin /Mika
+* repojen luonti /Laila
+* muutetaan namespacet /Anssi
+* muutetaan konfiguraatio NFS:lle /Pertti
+* poistetaan suuret tiedostot /Anssi & Santtu & Mika
+* tarkistetaan pakettien changelog (asiakkuudet pois) /Mika
+* viedään koodi githubiin /Mika
 
 Muuta
-# muutetaan binäärin nimi /Anssi
-# tehdään uusi avoimiin aineistoihin perustuvaa aikavyöhykedata /Matti Horttanainen
-# suunnitellaan kääntämis-järjestelmä 
+* muutetaan binäärin nimi /Anssi
+* tehdään uusi avoimiin aineistoihin perustuvaa aikavyöhykedata /Matti Horttanainen
+* suunnitellaan kääntämis-järjestelmä 
 
 
 
