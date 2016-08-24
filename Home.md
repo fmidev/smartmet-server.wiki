@@ -42,7 +42,7 @@ pluginit
 työkalut
 * smartmet-tools-conversion
 * smartmet-tools-querydata
-* smartmet-tools-qdcontour
+* smartmet-tools-contour
 
 Siirtyminen
 * repojen luonti /Laila
