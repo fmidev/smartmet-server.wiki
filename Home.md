@@ -11,6 +11,8 @@ Kirjastot
 * smartmet-library-giza
 * smartmet-library-locus
 * smartmet-library-regression
+* smartmet-library-imagine
+* (smartmet-library-grib)
 
 * smartmet-server
 
@@ -23,6 +25,7 @@ Enginet
 * smartmet-engine-contour
 * smartmet-engine-gis
 * smartmet-engine-geoip
+* (smartmet-engine-cdm)
 
 pluginit
 * smartmet-plugin-admin
@@ -41,3 +44,21 @@ pluginit
 työkalut
 * smartmet-tools-conversion
 * smartmet-tools-querydata
+* smartmet-tools-qdcontour
+
+Siirtyminen
+# repojen luonti /Laila
+# muutetaan namespacet /Anssi
+# muutetaan konfiguraatio NFS:lle /Pertti
+# poistetaan suuret tiedostot /Anssi & Santtu & Mika
+# tarkistetaan pakettien changelog (asiakkuudet pois) /Mika
+# viedään koodi githubiin /Mika
+
+Muuta
+# muutetaan binäärin nimi /Anssi
+# tehdään uusi avoimiin aineistoihin perustuvaa aikavyöhykedata /Matti Horttanainen
+# suunnitellaan kääntämis-järjestelmä 
+
+
+
+
