@@ -1,5 +1,3 @@
-Welcome to the smartmet-server wiki!
-
 Suunniteltu rakenne
 * Kaikki omiksi projekteikseen /repoiksi
 
