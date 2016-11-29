@@ -26,50 +26,53 @@ The server is INSPIRE compliant. It is used for FMI data services and product ge
 The server is especially good for extracting weather data and generating products based on gridded data (GRIB and NetCDF). The data is extracted and products generating always on-demand. 
 
 ## Server Structure
-SmartMet Server consists of following components:
-
-| Component       |Description                                       |
-|-----------------|--------------------------------------------------|
-| qdtools         |Helper programs to handle underling data          | 
-| libraries       |Libraries required to run programs and the server |
-| server          |The server daemon itself                          |
-| engines         |Common modules with a state                       |
-| plugins         |Plugins providing interfaces to clients           |
 
 ![](https://github.com/fmidev/smartmet-server/blob/master/SmartMet_Structure.png "Server structure")
 
+SmartMet Server consists of following components:
+
+<table>
+<tr>
+<th>Component</th><th>Description</th><th>Source Code</th>
+</tr>
+<tr valign="top">
+<td>qdtools         </td><td>Helper programs to handle underling data          </td><td> https://github.com/fmidev/smartmet-qdtools </td></tr>
+<tr valign="top">
+<td> Libraries       </td><td>Libraries required to run programs and the server </td><td> https://github.com/fmidev/smartmet-library-spine<br>
+     		     				    		     	 		  https://github.com/fmidev/smartmet-library-newbase<br>
+											  https://github.com/fmidev/smartmet-library-macgyver<br>
+											  https://github.com/fmidev/smartmet-library-gis<br>
+											  https://github.com/fmidev/smartmet-library-giza<br>
+											  https://github.com/fmidev/smartmet-library-locus<br>
+											  https://github.com/fmidev/smartmet-library-regression<br>
+											  https://github.com/fmidev/smartmet-library-imagine</td>
+</tr
+<tr valign="top">
+<td>Server          </td><td>The server daemon itself                          </td><td> https://github.com/fmidev/smartmet-server  </td>
+</tr>
+<tr valign="top">
+<td>Engines         </td><td>Common modules with a state                       </td><td> https://github.com/fmidev/smartmet-engine-geonames<br>
+											 https://github.com/fmidev/smartmet-engine-sputnik<br>
+											 https://github.com/fmidev/smartmet-engine-querydata<br>
+											 https://github.com/fmidev/smartmet-engine-observation<br>
+											 https://github.com/fmidev/smartmet-engine-contour<br>
+											 https://github.com/fmidev/smartmet-engine-gis </td>
+</tr>
+<tr valign="top">
+<td>Plugins         </td><td>Plugins providing interfaces to clients           </td><td> https://github.com/fmidev/smartmet-plugin-timeseries<br>
+											  https://github.com/fmidev/smartmet-plugin-meta<br>
+											  https://github.com/fmidev/smartmet-plugin-frontend<br>
+											  https://github.com/fmidev/smartmet-plugin-wfs<br>
+											  https://github.com/fmidev/smartmet-plugin-wms<br>
+											  https://github.com/fmidev/smartmet-plugin-autocomplete<br>
+											  https://github.com/fmidev/smartmet-plugin-backend<br>
+											  https://github.com/fmidev/smartmet-plugin-download<br>
+											  https://github.com/fmidev/smartmet-plugin-admin </td>
+</tr>
+</table>
+
 ## Licence
-The server is published with MIT-license. See [license](../blob/master/LICENCE)
-
-## How to test
-Following steps are required to perform a quick experiment installation:
-
-1. Get RHEL7 or CentOS7 server
-2. Clone, compile and install following packages, note that libraries has to be installed before compaling other packages
-  * smartmet-library-spine 
-  * smartmet-library-newbase 
-  * smartmet-library-macgyver
-  * smartmet-library-gis
-  * smartmet-library-giza
-  * smartmet-library-locus
-  * smartmet-library-regression
-  * smartmet-library-imagine
-  * https://github.com/fmidev/smartmet-server
-  * https://github.com/fmidev/smartmet-engine-querydata
-  * https://github.com/fmidev/smartmet-engine-geo
-  * https://github.com/fmidev/smartmet-engine-contour
-  * https://github.com/fmidev/smartmet-engine-gis
-  * https://github.com/fmidev/smartmet-plugin-admin
-  * https://github.com/fmidev/smartmet-plugin-wms
-
-3. Get some data i.e. from `http://data.fmi.fi/fmi-apikey/__your-api-key__/download?producer=hirlam&param=Pressure,Temperature,DewPoint,Humidity,WindUMS,WindVMS,Precipitation1h&bbox=19.1000000138525,59.6999999968758,31.7000000148709,70.0999999955105&levels=0&format=querydata&projection=EPSG:4326`
-4. Configure your server (`/etc/smartmet-server.conf`) to contain compiled engines and plugins
-5. Configure you data direcotry to querydata engine (`/etc/smarmet-server/engine/querydata.conf`)
-6. Configure WMS layer to match your parameters (i.e. temperature) and data in querydata engine configuration (`/etc/smartmet-server/plugins/wms`). See https://github.com/fmidev/smartmet-plugin-wms/wiki/WMS-Tutorial for more details.
-7. Start the Server (`systemctl start smartmet-server`)
-8. Access your WMS layer i.e in `http://localhost/wms?request=GetMap&service=WMS&layers=fmi:pal:temperature&height=400&width=400&bbox=60,19,65,25&styles=&version=1.3.0&crs=EPSG:4326&format=image/png`
-
-If you are interested in using the server operatively, don't hesitate to contact us! 
+The server is published with MIT-license.
 
 ## How to contribute
 Found a bug? Want to implement a new feature? Your contribution is very welcome!
