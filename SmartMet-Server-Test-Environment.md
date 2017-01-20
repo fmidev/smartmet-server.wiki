@@ -26,5 +26,5 @@ To create such environment for module testing, one could for example
 * using short module names, create symbolic links in engines/plugins directory for each engine/plugin module;  
   e.g. cd `<basedirectory>`engines; ln -s ../smartmet-engine-authentication ./authentication
 
-Module test can be run in module's test directory by running 'make test'; e.g.  
+Module test can be run in module directory by running 'make test'; e.g.  
 cd `<basedirectory>`/smartmet-engine-authentication; make test  
