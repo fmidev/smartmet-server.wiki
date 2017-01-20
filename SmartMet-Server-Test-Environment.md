@@ -21,10 +21,10 @@ Test configurations expect following directory structure (note: module directori
 
 To create such environment for module testing, one could for example
 * clone spine, server, engines and plugins to `<basedirectory>`
-* build and istall spine, server, engines and plugins
+* build and install spine, server, engines and plugins
 * create directories **engines** and **plugins** in `<basedirectory>`
 * using short module names, create symbolic links in engines/plugins directory for each engine/plugin module;  
   e.g. cd `<basedirectory>`engines; ln -s ../smartmet-engine-authentication ./authentication
 
 Module test can be run in module's test directory by running 'make test'; e.g.  
-cd `<basedirectory>/smartmet-engine-authentication; make test  
+cd `<basedirectory>`/smartmet-engine-authentication; make test  
