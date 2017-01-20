@@ -1,6 +1,7 @@
 # Test environment  
 
-Module tests are ment to be run against local postgres databases available in docker image **smartmet-server-test-db**; see https://hub.docker.com/r/fmidev/smartmet-server-test-db. Pull and run the image.  
+Module tests are ment to be run against local postgres databases available in docker image **smartmet-server-test-db**; see https://hub.docker.com/r/fmidev/smartmet-server-test-db. Pull and run the image with following command:
+`docker run --net host -p 5432:5432 fmidev/smartmet-server-test-db`  
 
 Test configurations expect following directory structure (note: module directories and named using short module names, e.g. _authentication_ instead of _smartmet-engine-authentication_):  
 
