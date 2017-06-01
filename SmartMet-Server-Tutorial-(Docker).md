@@ -17,9 +17,9 @@ Docker software has been installed on some Linux server where you have access to
 
 3. There are two ways to create the docker image
 
-a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile.
+a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile that is located on your local filesystem.
 
-**docker build --no-cache -t fmidev/smartmetserver**
+**docker build --no-cache -t fmidev/smartmetserver .**
 
 b. Or you can get the existing image of fmidev/smartmetserver by using command: 
 
