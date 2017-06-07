@@ -11,9 +11,7 @@ Docker software has been installed on some Linux server where you have access to
 1. Go to the place where public Docker contents are: https://hub.docker.com/ to verify what is available
 2. Search for Smartmet and you will get a page like below. Select fmidev/smartmetserver.
 
-
-![](images/Smartmet-public.png)
-
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Smartmet-public.png)
 
 3. There are two ways to create the docker image
 
