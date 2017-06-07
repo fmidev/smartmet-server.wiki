@@ -12,7 +12,7 @@ Docker software has been installed on some Linux server where you have access to
 2. Search for Smartmet and you will get a page like below. Select fmidev/smartmetserver.
 
 
-![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
+![](images/Smartmet public.PNG)
 
 
 3. There are two ways to create the docker image
