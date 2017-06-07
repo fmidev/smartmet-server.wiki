@@ -23,15 +23,11 @@ b. Or you can get the existing image of fmidev/smartmetserver by using command:
 
 **docker pull fmidev/smartmetserver**
 
-
-![](https://github.com/skaija/susan-testing/blob/master/Docker%20pull.PNG)
-
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Docker-pull.png)
 
 4. Verify the fmidev/smartmetserver image is there by command: **docker images**
 
-
-![](https://github.com/skaija/susan-testing/blob/master/Docker%20images.PNG)
-
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Docker-images.png)
 
 5. Get configuration files to your host machine before you create the container. This is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
 
