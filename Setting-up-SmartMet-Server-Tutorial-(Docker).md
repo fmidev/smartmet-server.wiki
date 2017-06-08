@@ -1,6 +1,6 @@
 # Tutorial
 
-This tutorial explains how to get Docker version of the SmartMet Server.
+This tutorial explains how to setup the SmartMet Server using Docker.
 
 ## Prereqs
 
@@ -63,3 +63,8 @@ b. Change data to querydata using the instructions you can find from:
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
 
 This is needed when data is imported from external sources to SmartMet-system.
+
+**Configuration**
+
+* Review Main Configuration File Tutorial (Docker) for configuring the main configuration file smartmet.conf.
+* Plugin and engine specific configuration tutorials can be found under the Plugin/Engine wiki page in question.
