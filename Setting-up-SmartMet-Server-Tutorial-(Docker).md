@@ -52,7 +52,7 @@ http://hostname:8080/admin?what=clusterinfo
 
 Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
 
-**Additional steps:**
+**Additional steps**
 
 a. You can get data from external sources using the script you can find from:
 
@@ -66,5 +66,5 @@ This is needed when data is imported from external sources to SmartMet-system.
 
 **Configuration**
 
-* Review Main Configuration File Tutorial (Docker) for configuring the main configuration file smartmet.conf.
+* Review **Main Configuration File Tutorial (Docker)** for configuring the main configuration file smartmet.conf.
 * Plugin and engine specific configuration tutorials can be found under the Plugin/Engine wiki page in question.
