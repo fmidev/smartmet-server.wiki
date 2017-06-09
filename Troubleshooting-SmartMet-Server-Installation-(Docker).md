@@ -11,7 +11,8 @@ http://hostname:8080/admin?what=qengine
 ```
 Note: Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
 
-1. Review file querydata.conf
+1. Review file querydata.conf. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/dcoker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. Go to the correct directory and enter command below for example:
+
 ```
 $ less querydata.conf
 ```
@@ -75,6 +76,6 @@ etc...
 ```
 $ docker exec -i -t contaner_id /bin/bash
 ```
-3. Check if the directory paths of each producer in the container are the same as in the configuration file. If they are not the same modify the querydata.conf on your host machine to match the container directory structure.
+3. Check if the directory paths of each producer that you are really using are the same in the container as they are in the configuration file. If they are not the same modify the querydata.conf on your host machine to match the container directory structure.
 
 4. Retest the issue
