@@ -28,7 +28,7 @@ b. Create a fresh image from the dockerfile that is located on your machine now.
 $ docker build --no-cache -t fmidev/smartmetserver .
 ```
 
-** Using the docker pull command**
+**Using the docker pull command**
 
 a. Get the existing image of fmidev/smartmetserver.
 ```
