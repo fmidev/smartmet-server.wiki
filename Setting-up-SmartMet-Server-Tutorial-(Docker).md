@@ -94,13 +94,13 @@ Note! replace hostname with your host machine name, by localhost or by host-ip. 
 **Additional steps**
 
 a. You can get data from external sources using the script you can find from:
-
+```
 https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-client/python
-
+```
 b. Change data to querydata using the instructions you can find from:
-
+```
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
-
+```
 This is needed when data is imported from external sources to SmartMet-system.
 
 **Configuration**
