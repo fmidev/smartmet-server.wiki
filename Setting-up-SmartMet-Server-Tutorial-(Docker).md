@@ -66,7 +66,7 @@ docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet
 a. Query below should return the broadcast cluster status information at the frontend.
 ```
 http://hostname:8080/admin?what=clusterinfo
-
+```
 <pre><code>
 <b>Broadcast Cluster Information </b>
 This server is a FRONTEND 
