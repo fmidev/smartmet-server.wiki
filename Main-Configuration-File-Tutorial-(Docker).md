@@ -14,7 +14,7 @@ The purpose of the main configuration file "smartmet.conf " is to define which p
 
 But inside Docker they show up under /etc/smartmet.
 
-1.	Review the file with less command for example:
+1.	Go to the correct directory and enter command below to review the file:
 ```
 $ less smartmet.conf
 ```
