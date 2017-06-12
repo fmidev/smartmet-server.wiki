@@ -64,11 +64,6 @@ hirlam_europe_pressure:
         number_to_keep          = 2;
 };
 
-hirlam-knmi_europe_surface:
-{
-        alias                   = "hirlam-knmi";
-        directory               = "/smartmet/data/hirlam-knmi/surface";
-
 etc...
 ```
 
