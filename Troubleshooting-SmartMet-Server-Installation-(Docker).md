@@ -2,7 +2,7 @@ Table of Contents
 =================
   * [Table of Contents](#table-of-contents)
   * [Querydata engine does not work](#querydata-engine-does-not-work)
-  * [Customizing HTTP/HTTPS proxy settings](#customizing-HTTP/HTTPS-proxy-settings)
+  * [Customizing proxy settings](#customizing-proxy-settings)
 
 # Querydata engine does not work
 
@@ -76,8 +76,8 @@ $ docker exec -i -t contaner_id /bin/bash
 
 4. Retest the issue
 
-# Customizing HTTP/HTTPS proxy settings
+# Customizing proxy settings
 
-1. Review steps defined at docker docs under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
+1. Review steps defined at **docker docs** under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
 
 https://docs.docker.com/engine/admin/systemd/
