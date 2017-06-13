@@ -1,7 +1,8 @@
 Table of Contents
 =================
   * [Table of Contents](#table-of-contents)
-  * [Querydata engine does not work](#Querydata-engine-does-not-work)
+  * [Querydata engine does not work](#querydata-engine-does-not-work)
+  * [Customizing HTTP/HTTPS proxy settings](#customizing-HTTP/HTTPS-proxy-settings)
 
 # Querydata engine does not work
 
@@ -74,3 +75,9 @@ $ docker exec -i -t contaner_id /bin/bash
 3. Check if the directory paths of each producer that you are really using are the same in the container as they are in the configuration file. If they are not the same modify the querydata.conf on your host machine to match the container directory structure.
 
 4. Retest the issue
+
+# Customizing HTTP/HTTPS proxy settings
+
+1. Review steps defined at docker docs under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
+
+https://docs.docker.com/engine/admin/systemd/
