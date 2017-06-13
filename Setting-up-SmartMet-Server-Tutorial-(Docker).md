@@ -42,6 +42,14 @@ $ git clone https://github.com/fmidev/docker-smartmetserver.git
 ```
 Having configuration files on your host machine is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
 
+**Note:** Using git clone above will create default folder structures like below for configuration files:
+
+**Configuration files:**
+```
+/$HOME/docker-smartmetserver/smartmetconf
+/$HOME/docker-smartmetserver/smartmetconf/engines
+/$HOME/docker-smartmetserver/smartmetconf/plugins
+```
 4. Verify the fmidev/smartmetserver image is there by command: 
 ```
 $ docker images
@@ -55,8 +63,8 @@ $ docker images
 * Makes the container to run in the background (-d)
 * Gets it restarted always regardless of the exit status
 * Uses folder /smartmet/data inside the container for data
-* Uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files
-(files were retrieved in step 5 already)
+* Uses folder $HOME/docker-smartmetserver/smartmetconf for configuration files
+(files were retrieved in step 3)
 * Binds port 80 of the container to port 8080 on the host machine.
 ```
 docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver
@@ -89,7 +97,7 @@ You should see something like this:
 
 ![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/QengineData.PNG)
 
-Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
+**Note:** replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
 
 **Additional steps**
 
