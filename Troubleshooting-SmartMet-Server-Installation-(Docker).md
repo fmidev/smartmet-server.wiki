@@ -3,6 +3,7 @@ Table of Contents
   * [Table of Contents](#table-of-contents)
   * [Querydata engine does not work](#querydata-engine-does-not-work)
   * [Customizing proxy settings](#customizing-proxy-settings)
+  * [TimeSeries plugin does not work](#timeseries-plugin-does-not-work)
 
 # Querydata engine does not work
 
@@ -81,3 +82,23 @@ $ docker exec -i -t contaner_id /bin/bash
 1. Review steps defined at **docker docs** under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
 
 https://docs.docker.com/engine/admin/systemd/
+
+# TimeSeries plugin does not work
+
+When trying to test the plugin, the query returns error messages only.
+
+1. Run for example the following request to fetch the temperature forecasted for the city of Helsinki:
+
+```
+http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
+```
+
+**Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
+
+It returns errors like below:
+
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/TimeSeriesErrors.PNG)
+
+2. Make sure that the FmiNames database is available in your docker installation and file geonames.conf has been configured correctly. You should have a separate docker-image fmidev/fminames-noreplicate.
+
+3. Add the missing setups and retest the issue
