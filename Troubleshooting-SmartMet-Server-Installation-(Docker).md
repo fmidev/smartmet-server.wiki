@@ -13,7 +13,7 @@ http://hostname:8080/admin?what=qengine
 ```
 Note: Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
 
-1. Review file querydata.conf. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. Go to the correct directory and enter command below for example:
+1. Review file querydata.conf. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. Go to the correct directory and enter command below for example:
 
 ```
 $ less querydata.conf
