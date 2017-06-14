@@ -79,7 +79,7 @@ $ docker exec -i -t contaner_id /bin/bash
 
 # Customizing proxy settings
 
-1. Review steps defined at **docker docs** under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
+1. Review steps defined at [**Docker docs**](https://docs.docker.com/engine/admin/systemd/) under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
 ```
 https://docs.docker.com/engine/admin/systemd/
 ```
