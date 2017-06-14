@@ -80,9 +80,9 @@ $ docker exec -i -t contaner_id /bin/bash
 # Customizing proxy settings
 
 1. Review steps defined at **docker docs** under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
-
+```
 https://docs.docker.com/engine/admin/systemd/
-
+```
 # TimeSeries plugin does not work
 
 When trying to test the plugin, the query returns error messages only.
