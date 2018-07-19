@@ -1,0 +1,30 @@
+Ubuntu 16.04 LTS
+## Docker
+
+`sudo apt-get install curl`
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+`sudo apt-get install software-properties-common`
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
+`sudo apt-get update`
+`apt-cache policy docker-ce`
+`sudo apt-get install -y docker-ce`
+
+### Check Docker is running
+
+`sudo systemctl status docker`
+`sudo usermod -aG docker ${USER}`
+`su - ${USER}`
+
+### Check docker group exists
+
+`id -nG`
+
+## Docker compose
+
+`sudo curl -L https://github.com/docker/compose/releases/download/1.18.0/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose`
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+### Check Docker compose is installed
+
+`docker-compose --version`
+
