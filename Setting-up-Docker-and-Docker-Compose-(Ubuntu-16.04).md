@@ -18,6 +18,8 @@
 
 `sudo systemctl status docker`
 
+### Add your user to the docker group
+
 `sudo usermod -aG docker ${USER}`
 
 `su - ${USER}`
