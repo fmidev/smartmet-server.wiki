@@ -1,5 +1,4 @@
-Ubuntu 16.04 LTS
-## Docker
+## Docker installation on Ubuntu 16.04 LTS
 
 `sudo apt-get install curl`
 
