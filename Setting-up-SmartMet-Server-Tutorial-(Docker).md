@@ -6,7 +6,7 @@ This tutorial explains how to setup the SmartMet Server using Docker.
 
 Docker software has been installed on some Linux server where you have access to already.
 
-## Getting Docker version of the SmartMet Server
+## Getting Docker version of the SmartMet Server for external use
 
 1. Go to the place where the public Docker contents are to verify what is available: 
 ```
@@ -124,3 +124,26 @@ This is needed when data is imported from external sources to SmartMet-system.
 
 Review [**Main Configuration File Tutorial (Docker)**](https://github.com/fmidev/smartmet-server/wiki/Main-Configuration-File-Tutorial-(Docker)) for configuring the main configuration file smartmet.conf.
 Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
+
+
+## Building instructions for local Docker version of the SmartMet Server (FMI internal) 
+
+## Prereqs
+
+Docker and Docker Compose
+
+https://github.com/fmidev/smartmet-server/wiki/Setting-up-Docker-and-Docker-Compose-(Ubuntu-16.04)
+
+1. Clone the smartmet-server-install repository from your home dir
+
+```cd ~`
+```git clone https://github.com/fmidev/smartmet-server-install.git```
+
+2. Build a fresh image
+
+```docker build --no-cache -t smartmet-server .```
+
+3. Run the image with Docker Compose
+
+```docker-compose up smartmet-server```
+
