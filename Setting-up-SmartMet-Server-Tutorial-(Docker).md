@@ -134,6 +134,8 @@ Docker and Docker Compose
 
 https://github.com/fmidev/smartmet-server/wiki/Setting-up-Docker-and-Docker-Compose-(Ubuntu-16.04)
 
+## Installation
+
 1. Clone the smartmet-server-install repository from your home dir
 
 ```
@@ -160,7 +162,7 @@ docker build --no-cache -t smartmet-server .
 docker-compose up smartmet-server
 ```
 
-4. Check status of the SmartMet Server
+4. Check the status of SmartMet Server
 
 ```
 http://localhost:8080/admin?what=clusterinfo
