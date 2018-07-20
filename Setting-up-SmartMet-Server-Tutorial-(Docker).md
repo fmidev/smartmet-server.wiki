@@ -137,6 +137,7 @@ https://github.com/fmidev/smartmet-server/wiki/Setting-up-Docker-and-Docker-Comp
 1. Clone the smartmet-server-install repository from your home dir
 
 ```cd ~`
+
 ```git clone https://github.com/fmidev/smartmet-server-install.git```
 
 2. Build a fresh image
@@ -146,4 +147,8 @@ https://github.com/fmidev/smartmet-server/wiki/Setting-up-Docker-and-Docker-Comp
 3. Run the image with Docker Compose
 
 ```docker-compose up smartmet-server```
+
+4. Check status of the SmartMet Server
+
+```http://localhost:8080/admin?what=clusterinfo```
 
