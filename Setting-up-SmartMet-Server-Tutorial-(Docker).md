@@ -126,7 +126,7 @@ Review [**Main Configuration File Tutorial (Docker)**](https://github.com/fmidev
 Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
 
 
-## Building instructions for local Docker version of the SmartMet Server (FMI internal) 
+## Building instructions for a local Docker version of SmartMet Server (FMI internal) 
 
 ## Prereqs
 
