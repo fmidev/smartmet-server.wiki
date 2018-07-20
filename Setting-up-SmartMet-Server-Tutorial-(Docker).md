@@ -23,7 +23,7 @@ That is useful in case you will need to remove the container and recreate it wit
   a. Go to the configuration repository in github to get the configuration files:
 
 ```
-https://github.com/fmidev/docker-smartmetserver.git
+https://github.com/fmidev/smartmet-server-install.git
 ```
 
   b. Click the **Clone or Download** button
@@ -33,14 +33,14 @@ https://github.com/fmidev/docker-smartmetserver.git
 **Note:** Another way to get the files is using:
 
 ```
-$ git clone https://github.com/fmidev/docker-smartmetserver.git
+$ git clone https://github.com/fmidev/smartmet-server-install.git
 ```
 
 Git clone will create default folder structures like below for the configuration files:
 ```
-$HOME/docker-smartmetserver/smartmetconf
-$HOME/docker-smartmetserver/smartmetconf/engines
-$HOME/docker-smartmetserver/smartmetconf/plugins
+$HOME/smartmet-server-install/conf
+$HOME/smartmet-server-install/conf/engines
+$HOME/smartmet-server-install/conf/plugins
 ```
 4. Create the docker image
 
@@ -50,7 +50,7 @@ There are two ways to create the docker image. You can build a fresh image by us
 
 Create a fresh image using the dockerfile that is located on your machine.
 ```
-$ docker build --no-cache -t fmidev/smartmetserver .
+$ docker build --no-cache -t smartmet-server .
 ```
 
 **Using the docker pull command**
