@@ -144,6 +144,10 @@ cd ~
 git clone https://github.com/fmidev/smartmet-server-install.git
 ```
 
+```
+cd smartmet-server-install
+```
+
 2. Build a fresh image
 
 ```
