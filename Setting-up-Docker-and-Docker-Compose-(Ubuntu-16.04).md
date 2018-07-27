@@ -2,7 +2,7 @@
 
 `sudo apt-get install curl`
 
-`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+`curl --fail --silent --show-error --location https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
 `sudo apt-get install software-properties-common`
 
