@@ -155,8 +155,13 @@ cd smartmet-server-install
 ```
 docker build --no-cache --tag smartmet-server .
 ```
+If the following error or similar occurs:
+```
+Get https://registry-1.docker.io/v2/: dial tcp 34.233.151.211:443: connect: connection refused
+```
+Add proxy settings to Docker systemd settings. [StackOverflow solution](https://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy#28093517).
 
-if the following error occurs:
+If the following error occurs:
 ```
 Got permission denied while trying to connect to the Docker daemon socket at...
 ```
