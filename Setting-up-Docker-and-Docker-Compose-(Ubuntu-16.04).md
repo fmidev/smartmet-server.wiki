@@ -2,6 +2,7 @@
 
 `sudo apt-get install curl`
 
+Add Docker-Ubuntu's repository key to APT's trusted package sources
 `curl --fail --silent --show-error --location https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
 `sudo apt-get install software-properties-common`
