@@ -55,7 +55,7 @@ Take the new group in use with: `su - ${USER}`
 
 ## Docker installation on Ubuntu 18.04.1 LTS
 
-`sudo apt install curl`
+`sudo apt install curl` (if missing)
 
 ### Add repository key to package manager
 
@@ -65,7 +65,7 @@ Add Docker-Ubuntu's repository key to APT's trusted package sources:
 
 ### Install manager for software repositories
 
-`sudo apt install software-properties-common`
+`sudo apt install software-properties-common` (if missing)
 
 `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
 
