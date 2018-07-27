@@ -2,11 +2,13 @@
 
 `sudo apt-get install curl`
 
+### Add repository key to package manager
+
 Add Docker-Ubuntu's repository key to APT's trusted package sources:
 
 `curl --fail --silent --show-error --location https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
-Install manager for software repositories:
+### Install manager for software repositories
 
 `sudo apt-get install software-properties-common`
 
@@ -14,7 +16,8 @@ Install manager for software repositories:
 
 `sudo apt-get update`
 
-Check that docker-ce package is available from Docker's repository:
+### Check availability of the docker-ce package
+It should be available from previously installed Docker-repository:
 
 `apt-cache policy docker-ce`
 
@@ -24,6 +27,8 @@ docker-ce:
    Installed: (none)
 ...
 ```
+
+### Install the docker-ce package
 
 `sudo apt-get install -y docker-ce`
 
