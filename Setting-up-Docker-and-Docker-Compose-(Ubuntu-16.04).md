@@ -14,7 +14,16 @@ Install manager for software repositories:
 
 `sudo apt-get update`
 
+Check that docker-ce package is available from Docker's repository:
+
 `apt-cache policy docker-ce`
+
+Should output something similar to:
+```
+docker-ce:
+   Installed: (none)
+...
+```
 
 `sudo apt-get install -y docker-ce`
 
