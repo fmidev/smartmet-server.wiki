@@ -155,6 +155,9 @@ cd smartmet-server-install
 ```
 docker build --no-cache --tag smartmet-server .
 ```
+
+#### Errors during build and solutions for them
+
 If the following error or similar occurs:
 ```
 Get https://registry-1.docker.io/v2/: dial tcp 34.233.151.211:443: connect: connection refused
@@ -167,7 +170,7 @@ Got permission denied while trying to connect to the Docker daemon socket at...
 ```
 Your username may not be a member of the `docker` group. Use `usermod -aG docker ${USER}`, then logout and login.
 
-For builds inside a **VirtualBox** (Ubuntu 18.04.1); if during the build you get the following error:
+**For builds inside a VirtualBox** (Ubuntu 18.04.1); if during the build you get the following error:
 ```
 curl: (5) Could not resolve proxy...
 error: skipping https://dl.fedoraproject.org/pub/epel/...
