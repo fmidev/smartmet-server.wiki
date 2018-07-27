@@ -136,7 +136,7 @@ https://github.com/fmidev/smartmet-server/wiki/Setting-up-Docker-and-Docker-Comp
 
 ## Installation
 
-1. Clone the smartmet-server-install repository from your home dir
+### 1. Clone the smartmet-server-install repository from your home dir
 
 ```
 cd ~
@@ -150,20 +150,27 @@ git clone https://github.com/fmidev/smartmet-server-install.git
 cd smartmet-server-install
 ```
 
-2. Build a fresh image
+### 2. Build a fresh image
 
 ```
 docker build --no-cache --tag smartmet-server .
 ```
 
-If the following error occurs:
+if the following error occurs:
 ```
 Got permission denied while trying to connect to the Docker daemon socket at...
 ```
 Your username may not be a member of the `docker` group. Use `usermod -aG docker ${USER}`, then logout and login.
 
+For builds inside a VirtualBox (Ubuntu 18.04.1), and during the build get the following error:
+```
+curl: (5) Could not resolve proxy...
+error: skipping https://dl.fedoraproject.org/pub/epel/...
+...
+```
+It may be that the container should use the same network settings as the virtual host. Add `--network host` to the build command.
 
-3. Run the image with Docker Compose
+### 3. Run the image with Docker Compose
 
 ```
 docker-compose up smartmet-server
