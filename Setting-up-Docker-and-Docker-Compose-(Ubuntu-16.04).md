@@ -40,7 +40,7 @@ docker-ce:
 
 `sudo usermod -aG docker ${USER}`
 
-`su - ${USER}`
+Take the new group in use with: `su - ${USER}`
 
 ## Docker compose installation
 
