@@ -153,8 +153,15 @@ cd smartmet-server-install
 2. Build a fresh image
 
 ```
-docker build --no-cache -t smartmet-server .
+docker build --no-cache --tag smartmet-server .
 ```
+
+If the following error occurs:
+```
+Got permission denied while trying to connect to the Docker daemon socket at...
+```
+Your username may not be a member of the `docker` group. Use `usermod -aG docker ${USER}`, then logout and login.
+
 
 3. Run the image with Docker Compose
 
