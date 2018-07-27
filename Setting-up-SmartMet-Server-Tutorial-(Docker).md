@@ -162,7 +162,7 @@ If the following error or similar occurs:
 ```
 Get https://registry-1.docker.io/v2/: dial tcp 34.233.151.211:443: connect: connection refused
 ```
-Add proxy settings to Docker systemd settings. [StackOverflow solution](https://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy#28093517).
+Add proxy settings to Docker systemd settings. See [Docker documentation](https://docs.docker.com/config/daemon/systemd/#httphttps-proxy) or [StackOverflow solution](https://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy#28093517).
 
 If the following error occurs:
 ```
