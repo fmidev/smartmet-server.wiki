@@ -60,15 +60,15 @@ SmartMet Server consists of the following components:
 											 https://github.com/fmidev/smartmet-engine-gis </td>
 </tr>
 <tr valign="top">
-<td>Plugins         </td><td>Plugins providing interfaces to clients           </td><td> <a href="https://github.com/fmidev/smartmet-plugin-timeseries/wiki">https://github.com/fmidev/smartmet-plugin-timeseries</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-meta/wiki">https://github.com/fmidev/smartmet-plugin-meta</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-frontend/wiki">https://github.com/fmidev/smartmet-plugin-frontend</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-wfs/wiki">https://github.com/fmidev/smartmet-plugin-wfs</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-wms/wiki">https://github.com/fmidev/smartmet-plugin-wms</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-autocomplete/wiki">https://github.com/fmidev/smartmet-plugin-autocomplete</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-backend/wiki">https://github.com/fmidev/smartmet-plugin-backend</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-download/wiki">https://github.com/fmidev/smartmet-plugin-download</a><br>
-											  <a href="https://github.com/fmidev/smartmet-plugin-admin/wiki">https://github.com/fmidev/smartmet-plugin-admin</a> </td>
+<td>Plugins         </td><td>Plugins providing interfaces to clients           </td><td> <a href="https://github.com/fmidev/smartmet-plugin-timeseries/wiki/Smartmet-plugin-timeseries">https://github.com/fmidev/smartmet-plugin-timeseries</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-meta/wiki/Smartmet-plugin-meta">https://github.com/fmidev/smartmet-plugin-meta</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-frontend/wiki/Smartmet-plugin-frontend">https://github.com/fmidev/smartmet-plugin-frontend</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-wfs/wiki/Smartmet-plugin-wfs">https://github.com/fmidev/smartmet-plugin-wfs</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-wms/wiki/Smartmet-plugin-wms">https://github.com/fmidev/smartmet-plugin-wms</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-autocomplete/wiki/Smartmet-plugin-autocomplete">https://github.com/fmidev/smartmet-plugin-autocomplete</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-backend/wiki/Smartmet-plugin-backend">https://github.com/fmidev/smartmet-plugin-backend</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-download/wiki/Smartmet-plugin-download">https://github.com/fmidev/smartmet-plugin-download</a><br>
+											  <a href="https://github.com/fmidev/smartmet-plugin-admin/wiki/Smartmet-plugin-admin">https://github.com/fmidev/smartmet-plugin-admin</a> </td>
 </tr>
 </table>
 
