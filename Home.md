@@ -89,7 +89,7 @@ Each module is documented in module [module wiki](../wiki).
 You may contact us thru the following channels:
 * Email: beta@fmi.fi
 * Facebook: https://www.facebook.com/fmibeta/
-* GitHub: [issues](../../issues)
+* GitHub: [issues](../issues)
 
 Other resources which may be useful:
 * Presentation about the server: http://www.slideshare.net/tervo/smartmet-server-providing-metocean-data
