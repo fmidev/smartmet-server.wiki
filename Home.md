@@ -83,7 +83,7 @@ Small changes and bug fixes can be submitted via pull request. In larger contrib
 Contributor License Agreement CLA is required in order to contribute. Please contact us for more information!
 
 ## Documentation
-Each module is documented in module [module wiki](../../wiki). 
+Each module is documented in module [module wiki](../wiki). 
 
 ## Communication and Resources
 You may contact us thru the following channels:
